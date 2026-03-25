@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9e9e9;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #202d3a;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    font-size: 2.8em;
+}
+
+.controls {
+    background-color: #32475c;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#search-bar, #sort-bar {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#search-bar { 
+    width: 170px; 
+}
+
+#movies-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1200px) { 
+    #movies-container { 
+        grid-template-columns: repeat(4, 1fr); 
+    } 
+}
+
+@media (max-width: 900px) { 
+    #movies-container { 
+        grid-template-columns: repeat(3, 1fr); 
+    } 
+}
+
+@media (max-width: 600px) { 
+    #movies-container { 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+}
+
+.movie-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.movie-info { 
+    padding: 5px; 
+}
+
+.movie-info h3 { 
+    font-size: 1.2em; 
+    margin: 10px 0; 
+    color: #000000;
+}
+
+.movie-info p { 
+    font-size: 0.8em; 
+    color: #000000;
+    font-weight: bold;
+    margin: 8px 0; 
+}
+
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+#prev-btn, #next-btn {
+    background-color: #3196da;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#prev-btn:hover:not(:disabled), #next-btn:hover:not(:disabled) {
+    background-color: #277cb4;
+}
+
+#prev-btn:disabled, #next-btn:disabled {
+    background-color: #b8bec2;
+    cursor: not-allowed;
+}

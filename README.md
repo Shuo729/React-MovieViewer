@@ -1,0 +1,2 @@
+# Project Overview
+This project is a React-based web application developed for CPSC 349. The goal was to rebuild a movie discovery interface using React components, state, and props while maintaining visual and functional consistency.
